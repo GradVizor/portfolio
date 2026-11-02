@@ -12,7 +12,7 @@ export const profile = {
   emailHref: "mailto:reishabhrathore2003@gmail.com",
   github: "https://github.com/GradVizor",
   linkedin: "https://linkedin.com/in/reishabh-rathore-278044333",
-  resumeUrl: "https://drive.google.com/file/d/1ZFtkIMjF9PVtDzFlV7dCFXnR5oPSkfkK/view?usp=sharing",
+  resumeUrl: "https://drive.google.com/file/d/1xGZF0bpuA9BCwpW91NiwX3_Q8AAP0b8J/view?usp=sharing",
   internshipLetterUrl: "https://drive.google.com/file/d/1rZS_nh_NK_0wbHffgdrT0RBjPw8CG0dg/view?usp=sharing",
   education: {
     institution: "Indian Institute of Information Technology, Design and Manufacturing Jabalpur",
