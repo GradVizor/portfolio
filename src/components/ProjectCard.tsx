@@ -1,4 +1,4 @@
-import { ExternalLink, Github, Play } from "lucide-react";
+import { Github, Play } from "lucide-react";
 import { useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { Project } from "../data/projects";
@@ -224,11 +224,7 @@ export default function ProjectCard({ project, flip = false, compact = false, ov
                 <Play size={13} /> {d.label}
               </a>
             ))}
-            {project.demos?.length === 1 && (
-              <span className="ml-auto font-mono text-[10px] tracking-widest text-ink-faint">
-                <ExternalLink size={12} className="inline" /> EXT_LINK
-              </span>
-            )}
+
           </div>
         </div>
       </div>

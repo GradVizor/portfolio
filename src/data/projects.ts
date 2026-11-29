@@ -187,6 +187,27 @@ export const projects: Project[] = [
   },
 ];
 
+export interface Publication {
+  title: string;
+  description: string;
+  venue: string;
+  location: string;
+  status: string;
+  paperId: string;
+}
+
+export const publications: Publication[] = [
+  {
+    title: "DocMate: Autonomous Doctor-Following Ward Assistant Robot",
+    description:
+      "A low-cost autonomous doctor-following ward assistant robot, accepted for presentation and publication.",
+    venue: "ICMSR 2026",
+    location: "Singapore",
+    status: "ACCEPTED",
+    paperId: "SG5256",
+  },
+];
+
 export interface ExperienceItem {
   id: string;
   title: string;

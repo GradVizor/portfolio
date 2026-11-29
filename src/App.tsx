@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Projects from "./components/Projects";
+import Publications from "./components/Publications";
 import Skills from "./components/Skills";
 import Starfield from "./components/Starfield";
 
@@ -31,6 +32,7 @@ export default function App() {
         <About />
         <Skills />
         <Projects />
+        <Publications />
         <Experience />
         <Contact />
       </main>
