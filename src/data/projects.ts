@@ -239,7 +239,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     id: "zenithra",
-    title: "Robotics Intern",
+    title: "Robotics Engineer Intern",
     org: "MapmyIndia (ZenithraTech)",
     location: "New Delhi",
     duration: "May 2025 — Jun 2026",
