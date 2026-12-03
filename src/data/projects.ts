@@ -202,7 +202,7 @@ export const publications: Publication[] = [
     description:
       "A low-cost autonomous doctor-following ward assistant robot, accepted for presentation and publication.",
     venue: "ICMSR 2026",
-    location: "Singapore",
+    location: "NUS, Singapore",
     status: "ACCEPTED",
     paperId: "SG5256",
   },

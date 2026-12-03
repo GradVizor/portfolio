@@ -31,15 +31,15 @@ export default function Publications() {
 
                 <p className="mt-3 text-[15px] leading-relaxed text-ink-dim">{pub.description}</p>
 
-                <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-line/70 pt-4 font-mono text-[11px] tracking-wider text-ink-dim">
+                <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-line/70 pt-4 font-mono text-[13px] tracking-wider text-ink-dim">
                   <span className="inline-flex items-center gap-1.5">
-                    <BadgeCheck size={13} className="text-cyan" /> {pub.venue}
+                    <BadgeCheck size={14} className="text-cyan" /> {pub.venue}
                   </span>
                   <span className="inline-flex items-center gap-1.5">
-                    <MapPin size={13} className="text-violet-soft" /> {pub.location}
+                    <MapPin size={14} className="text-violet-soft" /> {pub.location}
                   </span>
                   <span className="text-ink-faint">
-                    PAPER ID · <span className="text-ink">{pub.paperId}</span>
+                    PAPER ID · <span className="text-ink font-semibold">{pub.paperId}</span>
                   </span>
                 </div>
 
